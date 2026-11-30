@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Logo } from "./Logo";
-import { BOOKING_URL } from "@/lib/booking";
+import { CONTACT_EMAIL } from "@/lib/booking";
 
 const APP_URL = "https://app.agendata.fr/";
 
@@ -61,18 +61,20 @@ export function Header() {
           <a href={APP_URL} className="text-[14px] text-white/75 transition-colors hover:text-white">
             Se connecter
           </a>
-          <a
-            href={BOOKING_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden whitespace-nowrap text-[14px] text-white/75 transition-colors hover:text-white xl:inline"
-          >
-            Prendre rendez-vous
+          <a href={`mailto:${CONTACT_EMAIL}`} className="whitespace-nowrap text-[14px] text-white/75 transition-colors hover:text-white">
+            {CONTACT_EMAIL}
           </a>
           <a href="#test-gratuit" className="btn-iris !py-2.5 !text-[14px]">
-            Demander un test gratuit
+            Prendre rendez-vous
           </a>
         </div>
+
+        <a
+          href={`mailto:${CONTACT_EMAIL}`}
+          className="ml-auto mr-3 truncate text-[13px] text-white/75 transition-colors hover:text-white lg:hidden"
+        >
+          {CONTACT_EMAIL}
+        </a>
 
         <button
           type="button"
@@ -109,9 +111,7 @@ export function Header() {
             ))}
             <div className="menu-item mt-6 flex gap-5 text-[15px] text-white/70" style={{ animationDelay: "320ms" }}>
               <a href={APP_URL}>Se connecter</a>
-              <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)}>
-                Prendre rendez-vous
-              </a>
+              <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
             </div>
             <div className="menu-item mt-auto pb-[max(1.5rem,env(safe-area-inset-bottom))]" style={{ animationDelay: "380ms" }}>
               <a
@@ -119,7 +119,7 @@ export function Header() {
                 onClick={() => setOpen(false)}
                 className="flex h-14 w-full items-center justify-center rounded-2xl bg-iris text-[16px] font-semibold text-white shadow-[0_10px_40px_-10px_rgba(76,67,201,0.9)]"
               >
-                Demander un test gratuit
+                Prendre rendez-vous
               </a>
             </div>
           </nav>

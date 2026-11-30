@@ -1,4 +1,4 @@
-import { BOOKING_URL } from "@/lib/booking";
+import { BOOKING_URL, CONTACT_EMAIL } from "@/lib/booking";
 import { FAQ } from "@/lib/faq";
 import { APP_URL, AUDIENCES, KEYWORDS, LAST_UPDATED, PILLARS, SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, SITE_URL } from "@/lib/site";
 
@@ -19,7 +19,7 @@ export function JsonLd() {
         logo: `${SITE_URL}/favicon.svg`,
         description: SITE_DESCRIPTION,
         areaServed: { "@type": "Country", name: "France" },
-        contactPoint: { "@type": "ContactPoint", contactType: "sales", url: BOOKING_URL, availableLanguage: "fr" },
+        contactPoint: { "@type": "ContactPoint", contactType: "sales", url: BOOKING_URL, email: CONTACT_EMAIL, availableLanguage: "fr" },
       },
       {
         "@type": "WebSite",

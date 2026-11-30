@@ -1,4 +1,4 @@
-import { BOOKING_URL } from "@/lib/booking";
+import { BOOKING_URL, CONTACT_EMAIL } from "@/lib/booking";
 import { FAQ } from "@/lib/faq";
 import { APP_URL, AUDIENCES, FORMATS, PILLARS, SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 
@@ -15,12 +15,13 @@ ${SITE_NAME} est un service français (SaaS) destiné aux acteurs du tourisme : 
 - [Accueil](${SITE_URL}/): présentation du service, fonctionnement, public visé, FAQ et test gratuit
 - [Fonctionnement](${SITE_URL}/#fonctionnement): la chaîne de traitement, de la page web à la fiche touristique
 - [Questions fréquentes](${SITE_URL}/#faq): sources captées, intégration au SIT, dédoublonnage, relecture
-- [Test gratuit](${SITE_URL}/#test-gratuit): formulaire pour tester ${SITE_NAME} sur ses propres sources
+- [Test gratuit](${SITE_URL}/#test-gratuit): prise de rendez-vous pour tester ${SITE_NAME} sur ses propres sources
 - [Version complète pour LLM](${SITE_URL}/llms-full.txt): tout le contenu du site en Markdown
 
 ## Contact
 
 - [Prendre rendez-vous (démonstration de 30 minutes)](${BOOKING_URL})
+- Email : ${CONTACT_EMAIL}
 - [Se connecter à l'application](${APP_URL})
 `;
 }
@@ -67,9 +68,10 @@ ${FAQ.map((f) => `### ${f.q}\n\n${f.a}`).join("\n\n")}
 
 ## Test gratuit et contact
 
-Envoyez quelques sites représentatifs de votre territoire via le formulaire ${SITE_URL}/#test-gratuit : ${SITE_NAME} les traite puis vous présente, lors d'une démonstration, ce qui a été capté, normalisé et dédoublonné. Sans engagement.
+Réservez une démonstration de 30 minutes sur ${SITE_URL}/#test-gratuit et indiquez quelques sites représentatifs de votre territoire : ${SITE_NAME} les traite puis vous présente, lors d'une démonstration, ce qui a été capté, normalisé et dédoublonné. Sans engagement.
 
 - Prendre rendez-vous : ${BOOKING_URL}
+- Email : ${CONTACT_EMAIL}
 - Application : ${APP_URL}
 `;
 }

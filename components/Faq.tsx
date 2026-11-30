@@ -1,3 +1,4 @@
+import { CONTACT_EMAIL } from "@/lib/booking";
 import { FAQ } from "@/lib/faq";
 
 export function Faq() {
@@ -8,8 +9,9 @@ export function Faq() {
           <p className="kicker">FAQ</p>
           <h2 className="h-section mt-3">Vos questions, nos réponses.</h2>
           <p className="lede mt-6 max-w-[26rem]">
-            Une autre question ? Posez-la dans le formulaire de test, nous y répondrons pendant
-            la démonstration.
+            Une autre question ? Écrivez-nous à{" "}
+            <a href={`mailto:${CONTACT_EMAIL}`} className="text-ink underline underline-offset-4">{CONTACT_EMAIL}</a>
+            {" "}ou posez-la pendant la démonstration.
           </p>
         </div>
         <div data-reveal className="border-t border-line">
