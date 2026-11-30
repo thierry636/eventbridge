@@ -1,3 +1,6 @@
+/** Adresse de contact affichée dans le bandeau du site. */
+export const CONTACT_EMAIL = "contact@agendata.fr";
+
 /** Page de prise de rendez-vous (Calendly) — démonstration de 30 minutes. */
 export const BOOKING_URL = "https://calendly.com/thierry-almes-roadbridge/30min";
 
